@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+supabase
+python-dotenv
+weaviate-client
+sentence-transformers
+google-genai
+pydantic
+
